@@ -1,0 +1,38 @@
+@font-face{font-family:"Cormorant Garamond";src:url("https://yoguiomline.github.io/aurafit-catalogo/fonts/cormorant-latin.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("https://yoguiomline.github.io/aurafit-catalogo/fonts/dmsans-latin.woff2") format("woff2");font-weight:300 800;font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",sans-serif;background:#F8F3EB;color:#254936;line-height:1.6}
+a{color:inherit}
+header{background:#254936;color:#F8F3EB;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header a.home{display:flex;align-items:center;gap:12px;text-decoration:none}
+header img{height:44px}
+header span{font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600}
+nav{display:flex;gap:18px;font-size:13px;letter-spacing:.2em;font-weight:600}
+nav a{text-decoration:none;opacity:.9}
+main{max-width:1080px;margin:0 auto;padding:48px 24px}
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:34px;margin-bottom:12px}
+.kicker{font-size:12px;letter-spacing:.3em;font-weight:600;color:#B07F1A}
+.lead{font-size:19px;max-width:640px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:36px}
+.card{background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;border:1px solid #eadfcb;display:block}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.card div{padding:16px}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:26px}
+.card p{font-size:14px;opacity:.85}
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.prod .main{width:100%;border-radius:14px;display:block}
+.logo{width:150px;height:auto;margin-bottom:14px;mix-blend-mode:multiply}
+.hero{width:100%;border-radius:14px;margin-top:32px;display:block}
+dl{margin-top:22px;border-top:1px solid #d8c9a8}
+dl div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #e6dcc6}
+dt{font-size:12px;letter-spacing:.18em;font-weight:700;text-transform:uppercase;padding-top:3px}
+.btn{display:inline-block;margin-top:26px;background:#254936;color:#F8F3EB;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:600;letter-spacing:.06em}
+.thumbs{display:flex;gap:12px;margin-top:14px}
+.thumbs img{width:100%;border-radius:10px;background:#efe6d6}
+.vibra{background:#254936;color:#F8F3EB;border-radius:14px;padding:32px;margin-top:48px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.vibra h2{color:#F8F3EB;margin:0}
+.vibra .btn{background:#D7A33D;color:#254936;margin:0}
+footer{text-align:center;font-size:13px;padding:32px;opacity:.75}
+@media(max-width:760px){.prod{grid-template-columns:1fr}}
